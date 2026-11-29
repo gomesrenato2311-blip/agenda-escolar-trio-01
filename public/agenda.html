@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minha agenda - Agenda Escolar</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <h1 class="marca">Agenda Escolar</h1>
+    <div class="topo-acoes">
+      <span id="saudacao" class="saudacao"></span>
+      <button type="button" id="btn-sair" class="btn btn-sair">Sair</button>
+    </div>
+  </header>
+
+  <main class="agenda">
+    <section class="cartao" aria-labelledby="titulo-form">
+      <h2 id="titulo-form">Nova tarefa</h2>
+      <p id="msg" class="msg" role="alert" hidden></p>
+      <form id="form-tarefa" novalidate>
+        <div class="campo">
+          <label for="titulo">Título</label>
+          <input type="text" id="titulo" name="titulo" maxlength="100">
+        </div>
+        <div class="campo">
+          <label for="tipo">Tipo</label>
+          <select id="tipo" name="tipo">
+            <option value="">Selecione</option>
+            <option value="Prova">Prova</option>
+            <option value="Trabalho">Trabalho</option>
+            <option value="Outra">Outra</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="data">Data de entrega</label>
+          <input type="date" id="data" name="data">
+        </div>
+        <div class="campo">
+          <label for="descricao">Descrição (opcional)</label>
+          <textarea id="descricao" name="descricao" maxlength="500"></textarea>
+        </div>
+        <div class="opcao">
+          <input type="checkbox" id="lembrete" name="lembrete">
+          <label for="lembrete">Quero um lembrete por e-mail</label>
+        </div>
+        <button type="submit" class="btn btn-bloco" id="btn-salvar">Salvar tarefa</button>
+        <button type="button" class="btn btn-secundario btn-bloco" id="btn-cancelar" hidden style="margin-top:8px">Cancelar edição</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="titulo-lista">
+      <h2 id="titulo-lista">Minhas tarefas</h2>
+      <p id="vazio" class="vazio" hidden>Você ainda não tem tarefas cadastradas</p>
+      <ul id="lista" class="lista"></ul>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/agenda.js"></script>
+</body>
+</html>

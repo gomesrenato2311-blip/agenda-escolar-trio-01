@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar - Agenda Escolar</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <h1 class="marca">Agenda Escolar</h1>
+  </header>
+
+  <main class="centro">
+    <section class="cartao" aria-labelledby="titulo">
+      <h2 id="titulo">Entrar</h2>
+      <p id="msg" class="msg" role="alert" hidden></p>
+      <form id="form-login" novalidate>
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+        </div>
+        <div class="campo">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" name="senha" autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn-bloco" id="btn-entrar">Entrar</button>
+      </form>
+      <a class="link-voltar" href="cadastro.html">Criar uma conta</a>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
